@@ -47,6 +47,7 @@ _Class Log | Docente: Prof. Mentor Cloves Rocha.
 2. Ian Cassundé dos Santos, Eliabe Sales Silva Filho, João Pedro Machado Farias, Gabriel Pontes Rodrigues, Victor Gabriel Fernandes da Silva, Álvaro José Gomes de Oliveira
 3. Thiago Pimentel Ferreira de Souza Cabral, Guilherme César Teixeira Pontes Pereira, Igor da Cruz Ribeiro de Andrade, Kauã Manoel dos Santos Silva, Gabriel Rian Souza da Silva, Layzon Moura de Albuquerque
 4. Iago Vinicius Bandeira dos Santos, Iasmim Sales Rodrigues, João Pedro Gonçalves de lima, Marcos Gabriel Rocha Galvão e Miguel Victor de Oliveira Santos
+5. Alana Andrade Chagas, Aisha Gabriella de Souza La Plaze, Evelyn Yasmim Pires Franç, Guilherme Henrique de Sá Silva, Lívia Cesar de Oliveira.
 
 # Persona e Mapa de Empatia
 <img width="2400" height="1792" alt="Gemini_Generated_Image_7fkukp7fkukp7fku" src="https://github.com/user-attachments/assets/786a5796-58ee-4caf-8f96-25b853acc1e5" />
