@@ -14,3 +14,7 @@ Projeto Final da cadeira de Banco de Dados do Centro Universitário Maurício de
 O TendiTudo é um projeto acadêmico de controle de estoque para empresas de materiais de construção. O trabalho reúne conceitos estudados em Banco de Dados, como modelagem relacional, normalização, criação e manipulação de tabelas, comandos SQL, consultas, filtros, funções de agregação e relacionamentos entre dados.
 
 A proposta busca aplicar esses conhecimentos na organização de produtos, categorias e movimentações de estoque.
+
+### Link da Apresentação no Canva:
+
+https://www.canva.com/design/DAHcPqzBoeE/ss2jKbig4IlwarFLeHvR0A/edit
